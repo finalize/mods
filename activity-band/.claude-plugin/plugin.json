@@ -1,7 +1,7 @@
 {
   "name": "activity-band",
-  "version": "0.1.0",
-  "description": "入力欄の真上に、Claude Code のいまの動きとコンテキスト使用率をテキストで出す",
+  "version": "0.2.0",
+  "description": "入力欄の真上に、Claude Code のいまの動き、コンテキスト使用率、利用上限の使用率をテキストで出す",
   "author": {
     "name": "finalize",
     "url": "https://github.com/finalize"
