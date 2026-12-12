@@ -1,0 +1,12 @@
+{
+  "name": "activity-band",
+  "version": "0.1.0",
+  "description": "入力欄の真上に、Claude Code のいまの動きとコンテキスト使用率をテキストで出す",
+  "author": {
+    "name": "finalize",
+    "url": "https://github.com/finalize"
+  },
+  "homepage": "https://github.com/finalize/mods/tree/main/activity-band",
+  "repository": "https://github.com/finalize/mods",
+  "types": "./types/index.d.ts"
+}
